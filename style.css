@@ -1,0 +1,1044 @@
+/* Fundo azul com degradê */
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #0245a8, #3a86ff);
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(253, 253, 255);
+}
+
+/* Pequenos detalhes brancos, tipo pontos de luz */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(rgb(247, 247, 248) 1px, transparent 3px) repeat;
+    background-size: 40px 40px;
+    opacity: 0.12; /* leve para não atrapalhar */
+    pointer-events: none;
+}
+
+/* Centralização opcional do conteúdo */
+.container {
+    max-width: 800px;
+    margin: 60px auto;
+    background: rgba(245, 245, 245, 0);
+    backdrop-filter: blur(4px);
+    padding: 20px;
+    border-radius: 12px;
+}
+
+/* Tamanho das imagens sejam do mesmo tamamho e estrutura */
+ img {
+    max-width: 65%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* links da página, ter aceeso ao clicar */
+a {
+    color: #ffd700;
+    text-decoration: none;
+}
+
+/* link paara acessar o intagram */
+ a.btn {
+    display: inline-block;
+    padding: 10px 15px;
+    background-color: #021f81;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+/* efeito hover no link */
+ a.btn:hover {
+    background-color: #3a86ff;
+}
+
+/* Estilo dos títulos */
+h1, h2, h3 {
+    color: #ffffff;
+    text-align: center;
+}
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+h2 {
+    font-size: 2em;
+    margin-bottom: 15px;
+}
+h3 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}
+
+/* Estilo dos parágrafos */
+p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+p strong {
+    color: #ffd700;
+}
+p em {
+    color: #ffdd57;
+    font-style: italic;
+}
+
+/* Centralização do texto */
+.text-center {
+    text-align: center;
+}
+
+/* Espaçamento entre seções */
+.section {
+    margin-bottom: 40px;
+}
+
+.section:last-child {
+    margin-bottom: 0;
+}
+
+/* Estilo da logo */
+.logo {
+    display: block;
+    margin: 0 auto 20px auto;
+    max-width: 150px;
+}
+.logo:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s;
+}
+
+/* Estilo dos cards */
+.card {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 100px;
+    border-radius: 30px;
+    margin-bottom: 20px;
+    align-items: center;
+}
+.card.reverse {
+    flex-direction: row-reverse;
+}
+.card-img {
+    flex: 1;
+    margin-right: 20px;
+    border-radius: 8px;
+}
+.card.reverse .card-img {
+    margin-right: 0;
+    margin-left: 15px;
+}
+.card-content {
+    flex: 2;
+}
+.card-content h3 {
+    margin-top: 0;
+}
+.card-content p {
+    margin-bottom: 10px;
+}
+.card-content a.btn {
+    margin-top: 10px;
+}
+.card-content a.btn:hover {
+    background-color: #021f81;
+}
+
+/* Estilo para fundo claro em seções específicas */
+.bg-light {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 20px;
+    border-radius: 12px;
+}
+.bg-light .card {
+    background: rgba(255, 255, 255, 0.3);
+}
+.bg-light .card-content a.btn:hover {
+    background-color: #3a86ff;
+}
+
+/* Estilo do cabeçalho */
+.header {
+    background: rgba(0, 0, 0, 0.3);
+    padding: 15px 0;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.header .logo {
+    max-width: 120px;
+    margin-bottom: 10px;
+}
+.header h1 {
+    margin: 0;
+    font-size: 1.8em;
+}
+.header p {
+    margin: 5px 0 0 0;
+    font-size: 1em;
+}
+
+/* Estilo do banner inicial */
+.banner {
+    text-align: center;
+    padding: 60px 20px;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 12px;
+    margin-bottom: 40px;
+}
+.banner h2 {
+    font-size: 2.5em;
+    margin-bottom: 15px;
+}
+.banner p {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+.banner a.btn:hover {
+    background-color: #021f81;
+}
+
+/* Estilo dos horários de missa */
+.schedule-list {
+    list-style: none;
+    padding: 0;
+}
+.schedule-list li {
+    background: rgba(255, 255, 255, 0.1);
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 8px;
+}
+.schedule-list li strong {
+    color: #ffd700;
+}
+
+.schedule-list li em {
+    color: #ffdd57;
+    font-style: italic;
+}
+.schedule-list li:last-child {
+    margin-bottom: 0;
+}
+
+/* Responsividade para telas menores */
+@media (max-width: 768px) {
+    .card {
+        flex-direction: column;
+    }
+    .card.reverse {
+        flex-direction: column;
+    }
+    .card-img {
+        margin: 0 0 15px 0;
+    }
+    .card.reverse .card-img {
+        margin: 0 0 15px 0;
+    }
+}
+
+/* Estilo dos rodapés */
+.footer {
+    text-align: center;
+    padding: 15px 0;
+    background: rgba(0, 0, 0, 0.3);
+    margin-top: 40px;
+    border-radius: 12px;
+}
+.footer p {
+    margin: 0;
+    font-size: 0.9em;
+}
+.footer a {
+    color: #ffd700;
+}
+.footer a:hover {
+    text-decoration: underline;
+}
+
+/* Estilo dos botões secundários */
+a.btn-secondary {
+    display: inline-block;
+    padding: 8px 12px;
+    background-color: #555555;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+a.btn-secondary:hover {
+    background-color: #777777;
+}
+
+/* Estilo dos blocos de citação */
+blockquote {
+    border-left: 4px solid #ffd700;
+    padding-left: 15px;
+    margin: 20px 0;
+    font-style: italic;
+    color: #f0f0f0;
+}
+blockquote p {
+    margin: 0;
+}
+blockquote footer {
+    margin-top: 10px;
+    font-size: 0.9em;
+    color: #cccccc;
+}
+blockquote footer::before {
+    content: "— ";
+}
+
+/* Estilo das listas */
+ul.custom-list {
+    list-style-type: square;
+    padding-left: 20px;
+}
+ul.custom-list li {
+    margin-bottom: 8px;
+}
+ul.custom-list li:last-child {
+    margin-bottom: 0;
+}
+ul.custom-list li strong {
+    color: #ffd700;
+}
+ul.custom-list li em {
+    color: #ffdd57;
+    font-style: italic;
+}
+
+/* Estilo dos formulários */
+form {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 12px;
+}
+form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+form input, form textarea, form select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 5px;
+}
+form input[type="submit"] {
+    background-color: #021f81;
+    color: white;
+    cursor: pointer;
+}
+form input[type="submit"]:hover {
+    background-color: #3a86ff;
+}
+
+/* Estilo das tabelas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+table th, table td {
+    border: 1px solid #ffffff;
+    padding: 10px;
+    text-align: left;
+}
+table th {
+    background-color: rgba(0, 0, 0, 0.3);
+}
+table tr:nth-child(even) {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+table tr:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Estilo dos avisos */
+.alert {
+    background-color: #ffcc00;
+    color: #000000;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+.alert.success {
+    background-color: #4CAF50;
+    color: white;
+}
+.alert.error {
+    background-color: #f44336;
+    color: white;
+}
+.alert.info {
+    background-color: #2196F3;
+    color: white;
+}
+.alert.warning {
+    background-color: #ff9800;
+    color: white;
+}
+
+/* Estilo dos ícones sociais */
+.social-icons {
+    text-align: center;
+    margin-top: 20px;
+}
+.social-icons a {
+    display: inline-block;
+    margin: 0 10px;
+    color: #ffffff;
+    font-size: 1.5em;
+    text-decoration: none;
+}
+.social-icons a:hover {
+    color: #ffd700;
+}
+
+/* Estilo do Card de Horários de Missa */
+.card {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 100px;
+    border-radius: 30px;
+    margin-bottom: 20px;
+    align-items: center;
+}
+.card.reverse {
+    flex-direction: row-reverse;
+}
+.card-img {
+    flex: 0;
+    margin-right: 15px;
+    border-radius: 8px;
+}
+.card.reverse .card-img {
+    margin-right: 0;
+    margin-left: 15px;
+}
+.card-content {
+    flex: 2;
+}
+.card-content h3 {
+    margin-top: 0;
+}
+.card-content p {
+    margin-bottom: 10px;
+}
+.card-content a.btn {
+    margin-top: 10px;
+}
+.card-content a.btn:hover {
+    background-color: #021f81;
+}
+
+/* Estilo para fundo claro em seções específicas */
+.bg-light {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 20px;
+    border-radius: 12px;
+}
+.bg-light .card {
+    background: rgba(255, 255, 255, 0.3);
+}
+.bg-light .card-content a.btn:hover {
+    background-color: #3a86ff;
+}
+
+/* Estilo dos rodapés */
+.footer {
+    text-align: center;
+    padding: 15px 0;
+    background: rgba(0, 0, 0, 0.3);
+    margin-top: 40px;
+    border-radius: 12px;
+}
+.footer p {
+    margin: 0;
+    font-size: 0.9em;
+}
+.footer a {
+    color: #ffd700;
+}
+.footer a:hover {
+    text-decoration: underline;
+}
+
+/* Estilo dos botões secundários */
+a.btn-secondary {
+    display: inline-block;
+    padding: 8px 12px;
+    background-color: #555555;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+a.btn-secondary:hover {
+    background-color: #777777;
+}
+
+/* Estilo dos blocos de citação */
+blockquote {
+    border-left: 4px solid #ffd700;
+    padding-left: 15px;
+    margin: 20px 0;
+    font-style: italic;
+    color: #f0f0f0;
+}
+blockquote p {
+    margin: 0;
+}
+blockquote footer {
+    margin-top: 10px;
+    font-size: 0.9em;
+    color: #cccccc;
+}
+blockquote footer::before {
+    content: "— ";
+}
+
+/* Estilo das listas */
+ul.custom-list {
+    list-style-type: square;
+    padding-left: 20px;
+}
+ul.custom-list li {
+    margin-bottom: 8px;
+}
+ul.custom-list li:last-child {
+    margin-bottom: 0;
+}
+ul.custom-list li strong {
+    color: #ffd700;
+}
+ul.custom-list li em {
+    color: #ffdd57;
+    font-style: italic;
+}
+
+/* Estilo dos formulários */
+form {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 12px;
+}
+form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+form input, form textarea, form select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 5px;
+}
+form input[type="submit"] {
+    background-color: #021f81;
+    color: white;
+    cursor: pointer;
+}
+form input[type="submit"]:hover {
+    background-color: #3a86ff;
+}
+
+/* Estilo das tabelas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+table th, table td {
+    border: 1px solid #ffffff;
+    padding: 10px;
+    text-align: left;
+}
+table th {
+    background-color: rgba(0, 0, 0, 0.3);
+}
+table tr:nth-child(even) {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+table tr:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Estilo dos avisos */
+.alert {
+    background-color: #ffcc00;
+    color: #000000;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+.alert.success {
+    background-color: #4CAF50;
+    color: white;
+}
+.alert.error {
+    background-color: #f44336;
+    color: white;
+}
+.alert.info {
+    background-color: #2196F3;
+    color: white;
+}
+.alert.warning {
+    background-color: #ff9800;
+    color: white;
+}
+
+/* Estilo dos ícones sociais */
+.social-icons {
+    text-align: center;
+    margin-top: 20px;
+}
+.social-icons a {
+    display: inline-block;
+    margin: 0 10px;
+    color: #ffffff;
+    font-size: 1.5em;
+    text-decoration: none;
+}
+.social-icons a:hover {
+    color: #ffd700;
+}
+
+/* Estilo do Card de Horários de Missa */
+.card {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 100px;
+    border-radius: 30px;
+    margin-bottom: 20px;
+    align-items: center;
+}
+.card.reverse {
+    flex-direction: row-reverse;
+}
+.card-img {
+    flex: 1;
+    margin-right: 18px;
+    border-radius: 5px;
+}
+.card.reverse .card-img {
+    margin-right: 0;
+    margin-left: 12px;
+}
+.card-content {
+    flex: 2;
+}
+.card-content h3 {
+    margin-top: 0;
+}
+.card-content p {
+    margin-bottom: 10px;
+}
+.card-content a.btn {
+    margin-top: 10px;
+}
+.card-content a.btn:hover {
+    background-color: #021f81;
+}
+
+/* Estilo para fundo claro em seções específicas */
+.bg-light {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 20px;
+    border-radius: 12px;
+}
+.bg-light .card {
+    background: rgba(255, 255, 255, 0.3);
+}
+.bg-light .card-content a.btn:hover {
+    background-color: #3a86ff;
+}
+
+/* Estilo dos rodapés */
+.footer {
+    text-align: center;
+    padding: 15px 0;
+    background: rgba(0, 0, 0, 0.3);
+    margin-top: 40px;
+    border-radius: 12px;
+}
+.footer p {
+    margin: 0;
+    font-size: 0.9em;
+}
+.footer a {
+    color: #ffd700;
+}
+.footer a:hover {
+    text-decoration: underline;
+}
+
+/* Estilo dos botões secundários */
+a.btn-secondary {
+    display: inline-block;
+    padding: 8px 12px;
+    background-color: #555555;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+a.btn-secondary:hover {
+    background-color: #777777;
+}
+
+ul{
+    display: flex;
+    justify-content: center;
+    gap:50px;
+    list-style: none;
+    padding: 30px;
+    margin: 0 auto;
+}
+li{
+    font-size: 20px;
+}
+li a{
+    text-decoration: none;
+    color: white;
+}
+li a:hover{
+    color: #ffd700;
+}
+
+/* Contato */
+#contato {
+    text-align: center;
+    padding: 40px 20px;
+}
+#contato h2 {
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+#contato p {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+#contato p strong {
+    color: #f7d201;
+}
+#contato p em {
+    color: #ffdd57;
+    font-style: italic;
+}
+
+/* Contato */
+#contato {
+    text-align: center;
+    padding: 40px 20px;
+}
+#contato h2 {
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+#contato p {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+#contato p strong {
+    color: #fcd600;
+}
+#contato p em {
+    color: #ffdd57;
+    font-style: italic;
+}
+
+/* Estilo do mapa incorporado */
+#mapa {
+    width: 100%;
+    height: 400px;
+    border: none;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+#mapa:hover {
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Cor do contato do Instagram */
+a.instagram-link {
+    color: #3091e1;
+    font-weight: bold;
+}
+a.instagram-link:hover {
+    color: #ffd700;
+    text-decoration: underline;
+}
+
+/* Estilo do botão de voltar ao topo */
+#back-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #021f81;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 20px;
+    display: none; /* Inicialmente oculto */
+}
+#back-to-top:hover {
+    background-color: #3a86ff;
+}
+/* Exibir o botão quando a página for rolada para baixo */
+#back-to-top.show {
+    display: block;
+}
+/* Estilo do botão "Tela inicial" */
+#btn {
+    position: fixed;
+    bottom: 100px;
+    right: 30px;
+    background-color: #021f81;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 16px;
+    cursor: pointer;
+
+}
+#btn:hover {
+    background-color: #3a86ff;
+}
+
+/* Estilo do texto exibido ao clicar no botão */
+#texto {
+    position: fixed;
+    bottom: 140px;
+    right: 30px;
+    background-color: rgba(0, 0, 0, 0.7);
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-size: 14px;
+    display: none; /* Inicialmente oculto */
+}
+#texto.show {
+    display: block;
+}
+
+/* Estilo do botão do "Clique aqui" , com a imagem de Dom Bosco */
+#clique-aqui-btn {
+    position: fixed;
+    bottom: 160px;
+    right: 30px;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+#clique-aqui-btn img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+#clique-aqui-btn:hover img {
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+/* Estilo do texto exibido ao clicar no botão "Clique aqui" */
+#clique-aqui-texto {
+    position: fixed;
+    bottom: 220px;
+    right: 30px;
+    background-color: rgba(0, 0, 0, 0.7);
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-size: 14px;
+    display: none; /* Inicialmente oculto */
+}
+#clique-aqui-texto.show {
+    display: block;
+}
+
+/* Estilo do botão de inscrição */
+#inscricao-btn {
+    position: fixed;
+    bottom: 220px;
+    right: 30px;
+    background-color: #021f81;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+#inscricao-btn:hover {
+    background-color: #3a86ff;
+}
+
+/* Estilo do link de inscrição */
+#inscricao-link {
+    color: #ffd700;
+    font-weight: bold;
+}
+#inscricao-link:hover {
+    text-decoration: underline;
+}
+
+/* Espaçamento extra para o conteúdo principal */
+body {
+    padding-bottom: 60px; /* Espaço para o rodapé fixo */
+}
+
+/* Estilo do botão de inscrição */
+#inscricao-btn {
+    position: fixed;
+    bottom: 220px;
+    right: 30px;
+    background-color: #021f81;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+#inscricao-btn:hover {
+    background-color: #3a86ff;
+}
+
+/* Estilo do link de inscrição */
+#inscricao-link {
+    color: #ffd700;
+    font-weight: bold;
+}
+#inscricao-link:hover {
+    text-decoration: underline;
+}
+.img-centralizada {
+    display: block;
+    margin: 0 auto;
+}
+
+/* Responsividade para telas menores */
+@media (max-width: 768px) {
+    .card {
+        flex-direction: column;
+    }
+    .card.reverse {
+        flex-direction: column;
+    }
+    .card-img {
+        margin: 0 0 16px 0;
+    }
+    .card.reverse .card-img {
+        margin: 0 0 15px 0;
+    }
+}
+
+.countainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+.countainer h2 {
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+.countainer p {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+.countainer p strong {
+    color: #fcd600;
+}
+.countainer p em {
+    color: #ffdd57;
+    font-style: italic;
+}
+
+/* Animação suave ao clicar nos links internos */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corpo do site */
+body {
+    width: 100%;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+/* Container padrão */
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 15px;
+}
+img {
+    max-width: 60%;
+    height: auto;
+    display: block;
+}
+
+h1 {
+    font-size: clamp(1.5rem, 4vw, 22.5rem);
+}
+
+p {
+    font-size: clamp(1rem, 3vw, 1.2rem);
+}
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+    }
+
+    .container {
+        padding: 10px;
+    }
+}
+
+
+
+/* Fim do CSS */
