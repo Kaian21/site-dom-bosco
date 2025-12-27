@@ -9,7 +9,7 @@ body {
 
 /* Pequenos detalhes brancos, tipo pontos de luz */
 body::before {
-    content: "";
+    content: "none";
     position: fixed;
     top: 0;
     left: 0;
@@ -251,13 +251,13 @@ p em {
 .footer {
     text-align: center;
     padding: 15px 0;
-    background: rgba(0, 0, 0, 0.3);
+    background: rgb(255, 255, 255);
     margin-top: 40px;
     border-radius: 12px;
 }
 .footer p {
     margin: 0;
-    font-size: 0.9em;
+    font-size: 1.5em;
 }
 .footer a {
     color: #ffd700;
@@ -473,7 +473,7 @@ table tr:hover {
 }
 .footer p {
     margin: 0;
-    font-size: 0.9em;
+    font-size: 1.5em;
 }
 .footer a {
     color: #ffd700;
@@ -681,15 +681,19 @@ table tr:hover {
 
 /* Estilo dos rodapés */
 .footer {
+    width: 100%;
     text-align: center;
-    padding: 15px 0;
-    background: rgba(0, 0, 0, 0.3);
+    padding: 25px 15px;
     margin-top: 40px;
-    border-radius: 12px;
+    background: linear-gradient(to right, #4fa3d1, #6bb7e6, #4fa3d1);
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+    color: white;
 }
 .footer p {
-    margin: 0;
-    font-size: 0.9em;
+    margin: 6px 0;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.9);
 }
 .footer a {
     color: #ffd700;
@@ -1004,8 +1008,8 @@ body {
 
 /* Container padrão */
 .container {
-    width: 100%;
-    max-width: 1200px;
+    width: 70%;
+    max-width: 1000px;
     margin: auto;
     padding: 15px;
 }
