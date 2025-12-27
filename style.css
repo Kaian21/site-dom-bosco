@@ -685,10 +685,10 @@ table tr:hover {
     text-align: center;
     padding: 25px 15px;
     margin-top: 40px;
-    background: linear-gradient(to right, #4fa3d1, #6bb7e6, #4fa3d1);
+    background: linear-gradient(to right, #3a86ff, #3a86ff, #3a86ff);
     border-top-left-radius: 25px;
     border-top-right-radius: 25px;
-    color: white;
+    color: blue;
 }
 .footer p {
     margin: 6px 0;
